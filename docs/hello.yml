@@ -208,7 +208,7 @@ proxies:
   name: HKT AnyTLS
   password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
   port: 1699
-  server: hkt2.mjhy2.com
+  server: 7dewb.mjhy2.com
   skip-cert-verify: true
   sni: any.mjanyt.com
   type: anytls
