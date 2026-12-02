@@ -77,7 +77,7 @@ proxies:
   name: JP 1
   network: ws
   port: 16617
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -93,7 +93,7 @@ proxies:
   name: JP 2
   network: ws
   port: 16617
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -146,7 +146,7 @@ proxies:
   name: SG 1 (OpenAI)
   network: ws
   port: 16618
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -162,7 +162,7 @@ proxies:
   name: SG 2 (OpenAI)
   network: ws
   port: 16618
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -226,7 +226,7 @@ proxies:
   name: HK 1
   network: ws
   port: 16632
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -242,7 +242,7 @@ proxies:
   name: HK 2
   network: ws
   port: 16632
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -274,7 +274,7 @@ proxies:
   name: HK WAP 1
   network: ws
   port: 16622
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -290,7 +290,7 @@ proxies:
   name: HK WAP 2
   network: ws
   port: 16622
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -331,7 +331,7 @@ proxies:
   name: IN 1
   network: ws
   port: 16626
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -347,7 +347,7 @@ proxies:
   name: TW 1
   network: ws
   port: 16616
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -363,7 +363,7 @@ proxies:
   name: TW 2 (OpenAI)
   network: ws
   port: 16616
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -407,7 +407,7 @@ proxies:
   name: US LA 1 (OpenAI)
   network: ws
   port: 16648
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -423,7 +423,7 @@ proxies:
   name: US LA 2 (OpenAI)
   network: ws
   port: 16648
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -455,7 +455,7 @@ proxies:
   name: CA 1
   network: ws
   port: 16641
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -471,7 +471,7 @@ proxies:
   name: CA 2
   network: ws
   port: 16641
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -515,7 +515,7 @@ proxies:
   name: DE 1
   network: ws
   port: 16644
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -531,7 +531,7 @@ proxies:
   name: DE 2
   network: ws
   port: 16644
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -547,7 +547,7 @@ proxies:
   name: UK 1 (OpenAI)
   network: ws
   port: 16645
-  server: is2g9p.v2.cdn-source.com
+  server: p6-olduser.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
@@ -563,7 +563,7 @@ proxies:
   name: UK 2
   network: ws
   port: 16645
-  server: oxaouf.v2.cdn-source.com
+  server: 46e4h.linuxlh.xin
   type: vmess
   udp: true
   uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
