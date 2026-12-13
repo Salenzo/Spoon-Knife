@@ -16,7 +16,6 @@ The worker only reads the matching static asset in this deployment. It never acc
 an upstream URL. Missing aliases and expired subscriptions cannot select a different feed.
 No access control is added to the existing public assets.
 
-From this directory run `npm ci && npm run build && npm test` with Node 22.12+.
-Commit the generated root worker alongside source changes. Pages needs the repository
-root as output directory with advanced mode enabled. No install step is required at deployment.
-Keep the root worker, routes and converter files when updating docs.
+The upstream publisher supplies static aliases under docs: <id>.yml,
+<id>-sr.yml and <id>-qx.txt. GitHub Pages serves these at its site root.
+The root Worker only selects an asset. No build step is required.

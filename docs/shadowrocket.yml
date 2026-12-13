@@ -1,0 +1,588 @@
+proxies:
+- alterId: 0
+  cipher: auto
+  name: SG 1 (OpenAI)
+  network: ws
+  port: 16618
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: SG 2 (OpenAI)
+  network: ws
+  port: 16618
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: TW 2 (OpenAI)
+  network: ws
+  port: 16616
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: US LA 1 (OpenAI)
+  network: ws
+  port: 16648
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: US LA 2 (OpenAI)
+  network: ws
+  port: 16648
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: US LA 3 (OpenAI)
+  network: ws
+  port: 16648
+  server: wsbt1g.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: UK 1 (OpenAI)
+  network: ws
+  port: 16645
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- down: 3000
+  name: JP Hysteria2
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1443
+  server: g9vz4.mjhy2.com
+  skip-cert-verify: true
+  sni: jp.mjhy2.com
+  type: hysteria2
+  up: 3000
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: JP AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1663
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: any.mjanyt.com
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: JP 1
+  network: ws
+  port: 16617
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: JP 2
+  network: ws
+  port: 16617
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: JP 3
+  network: ws
+  port: 16617
+  server: wsbt1g.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- down: 3000
+  name: SG Hysteria2
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1443
+  server: qzzpq.mjhy2.com
+  skip-cert-verify: true
+  sni: sg.mjhy2.com
+  type: hysteria2
+  up: 3000
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: SG AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1662
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: any.mjanyt.com
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: SG 3
+  network: ws
+  port: 16618
+  server: wsbt1g.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: HK AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1661
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: any.mjanyt.com
+  type: anytls
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: HKT AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1699
+  server: 7dewb.mjhy2.com
+  skip-cert-verify: true
+  sni: any.mjanyt.com
+  type: anytls
+  udp: true
+- down: 3000
+  name: HK Hysteria2
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1443
+  server: j73at.mjhy2.com
+  skip-cert-verify: true
+  type: hysteria2
+  up: 3000
+- alterId: 0
+  cipher: auto
+  name: HK 1
+  network: ws
+  port: 16632
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: HK 2
+  network: ws
+  port: 16632
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: HK 3
+  network: ws
+  port: 16632
+  server: wsbt1g.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: HK WAP 1
+  network: ws
+  port: 16622
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: HK WAP 2
+  network: ws
+  port: 16622
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: HK WAP 3
+  network: ws
+  port: 16622
+  server: wsbt1g.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- down: 3000
+  name: KR Hysteria2
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1443
+  server: jv2le.mjhy2.com
+  skip-cert-verify: true
+  sni: kr.mjhy2.com
+  type: hysteria2
+  up: 3000
+- alterId: 0
+  cipher: auto
+  name: IN 1
+  network: ws
+  port: 16626
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: TW 1
+  network: ws
+  port: 16616
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: TW 3
+  network: ws
+  port: 16616
+  server: wsbt1g.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: US LA AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1672
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: us.mjanyt.com
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: CA 1
+  network: ws
+  port: 16641
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: CA 2
+  network: ws
+  port: 16641
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: CA 3
+  network: ws
+  port: 16641
+  server: wsbt1g.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: FR AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1691
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: any.mjanyt.com
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: DE 1
+  network: ws
+  port: 16644
+  server: p6-olduser.linuxlh.xin
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: DE 2
+  network: ws
+  port: 16644
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: UK 2
+  network: ws
+  port: 16645
+  server: k8hpxh.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alterId: 0
+  cipher: auto
+  name: UK 3
+  network: ws
+  port: 16645
+  server: wsbt1g.v2.cdn-source.com
+  type: vmess
+  udp: true
+  uuid: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  ws-headers:
+    Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+  ws-opts:
+    headers:
+      Host: aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com
+    path: /
+  ws-path: /
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: VN AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1665
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: any.mjanyt.com
+  type: anytls
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: RU AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1671
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: eu.mjanyt.com
+  type: anytls
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: TR AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1673
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: eu.mjanyt.com
+  type: anytls
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: NG AnyTLS
+  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
+  port: 1681
+  server: u2xak.mjanyt.com
+  skip-cert-verify: true
+  sni: eu.mjanyt.com
+  type: anytls
+  udp: true
