@@ -229,18 +229,6 @@ proxies:
   sni: any.mjanyt.com
   type: anytls
   udp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: HKT AnyTLS
-  password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb
-  port: 1699
-  server: 7dewb.mjhy2.com
-  skip-cert-verify: true
-  sni: any.mjanyt.com
-  type: anytls
-  udp: true
 - down: 3000
   name: HK Hysteria2
   password: ebd74b32-b628-4add-b7c4-4d34c3eb53cb

@@ -14,7 +14,6 @@ hysteria2=qzzpq.mjhy2.com:1443, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, t
 anytls=u2xak.mjanyt.com:1662, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, over-tls=true, tls-host=any.mjanyt.com, tls-verification=true, udp-relay=true, tag=SG AnyTLS
 vmess=o3ru07.v2.cdn-source.com:16618, method=aes-128-gcm, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, aead=true, obfs=ws, obfs-host=aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com, obfs-uri=/, udp-relay=true, tag=SG 3
 anytls=u2xak.mjanyt.com:1661, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, over-tls=true, tls-host=any.mjanyt.com, tls-verification=true, udp-relay=true, tag=HK AnyTLS
-anytls=7dewb.mjhy2.com:1699, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, over-tls=true, tls-host=any.mjanyt.com, tls-verification=true, udp-relay=true, tag=HKT AnyTLS
 hysteria2=j73at.mjhy2.com:1443, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, tls-host=j73at.mjhy2.com, tls-verification=true, udp-relay=true, tag=HK Hysteria2
 vmess=p6-olduser.linuxlh.xin:16632, method=aes-128-gcm, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, aead=true, obfs=ws, obfs-host=aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com, obfs-uri=/, udp-relay=true, tag=HK 1
 vmess=px4g4j.v2.cdn-source.com:16632, method=aes-128-gcm, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, aead=true, obfs=ws, obfs-host=aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com, obfs-uri=/, udp-relay=true, tag=HK 2
