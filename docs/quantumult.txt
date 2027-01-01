@@ -36,5 +36,6 @@ vmess=px4g4j.v2.cdn-source.com:16645, method=aes-128-gcm, password=ebd74b32-b628
 vmess=o3ru07.v2.cdn-source.com:16645, method=aes-128-gcm, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, aead=true, obfs=ws, obfs-host=aea919a25246e7098b24a4dccf1592d3.mobgslb.tbcache.com, obfs-uri=/, udp-relay=true, tag=UK 3
 anytls=u2xak.mjanyt.com:1665, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, over-tls=true, tls-host=any.mjanyt.com, tls-verification=true, udp-relay=true, tag=VN AnyTLS
 anytls=u2xak.mjanyt.com:1671, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, over-tls=true, tls-host=eu.mjanyt.com, tls-verification=true, udp-relay=true, tag=RU AnyTLS
+anytls=u2xak.mjanyt.com:1674, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, over-tls=true, tls-host=eu.mjanyt.com, tls-verification=true, udp-relay=true, tag=UA AnyTLS
 anytls=u2xak.mjanyt.com:1673, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, over-tls=true, tls-host=eu.mjanyt.com, tls-verification=true, udp-relay=true, tag=TR AnyTLS
 anytls=u2xak.mjanyt.com:1681, password=ebd74b32-b628-4add-b7c4-4d34c3eb53cb, over-tls=true, tls-host=eu.mjanyt.com, tls-verification=true, udp-relay=true, tag=NG AnyTLS
